@@ -27,10 +27,6 @@ local abdel = {
 vim.keymap.set("n", "<leader>d", function() deploy(abdel) end, { desc = "ship it" })
 ```
 
-### `:Impact`
-
-<img src="assets/impact.svg" width="100%" alt="Impact numbers" />
-
 ### `:Architecture testing-lab`
 
 Each PR's tests run on **ECS Fargate** instead of GitHub runners. I designed and built it end to end, all in **Terraform**.
@@ -39,9 +35,9 @@ Each PR's tests run on **ECS Fargate** instead of GitHub runners. I designed and
 
 ### `:Changelog`
 
-- **CI/CD.** Cut lint/type-check Actions minutes 44% per commit, sharded the ~52k-test release suite, and built dependency-graph test selection so PRs only run the tests a change can reach (~24% of files at the median).
-- **Alerting.** Own three Terraform-managed production Lambdas that route Sentry and GitHub events to Teams, including a release QA digest with revert detection.
-- **Security lead.** Ran a company-wide hardening initiative: ~160 tickets across 7 engineers, ~40 fixes shipped myself (tenant isolation, deny-by-default auth, privilege escalation), plus SHA-pinned actions and least-privilege CI permissions.
+- **CI/CD.** Faster GitHub Actions through caching and sharding, plus dependency-graph test selection so PRs only run the tests a change can reach.
+- **Alerting.** Terraform-managed Lambdas that route Sentry and GitHub events to Teams, including a release QA digest with revert detection.
+- **Security.** Led a hardening initiative: tenant isolation, deny-by-default auth, privilege-escalation fixes, SHA-pinned actions and least-privilege CI permissions.
 - **AI QA agent.** Claude + Playwright over MCP triaging staging deploys inside a locked-down sandbox.
 
 ### `:Lazy`
