@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Abdel Perez, DevOps / Platform Engineer" />
+<img src="assets/header.svg?v=3" width="100%" alt="Abdel Perez, DevOps / Platform Engineer" />
 
 <br/><br/>
 
@@ -59,20 +59,17 @@ vim.keymap.set("n", "<leader>d", function() deploy(abdel) end, { desc = "ship it
 ### `:Telescope repos`
 
 <p align="center">
-  <a href="https://github.com/A1rlay/qa-pulse"><img src="assets/card-qa-pulse.svg" width="49%" alt="qa-pulse" /></a>
-  <a href="https://github.com/A1rlay/nvim-config"><img src="assets/card-nvim-config.svg" width="49%" alt="nvim-config" /></a>
+  <a href="https://github.com/A1rlay/qa-pulse"><img src="assets/card-qa-pulse.svg?v=3" width="49%" alt="qa-pulse" /></a>
+  <a href="https://github.com/A1rlay/nvim-config"><img src="assets/card-nvim-config.svg?v=3" width="49%" alt="nvim-config" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/A1rlay/portfolio"><img src="assets/card-portfolio.svg" width="49%" alt="portfolio" /></a>
-  <a href="https://github.com/A1rlay/terminalConfig"><img src="assets/card-terminalConfig.svg" width="49%" alt="terminalConfig" /></a>
+  <a href="https://github.com/A1rlay/portfolio"><img src="assets/card-portfolio.svg?v=3" width="49%" alt="portfolio" /></a>
+  <a href="https://github.com/A1rlay/terminalConfig"><img src="assets/card-terminalConfig.svg?v=3" width="49%" alt="terminalConfig" /></a>
 </p>
 
 ### `:checkhealth`
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=A1rlay&show_icons=true&theme=monokai&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A1rlay&layout=compact&theme=monokai&hide_border=true&langs_count=8" />
-</div>
+<img src="assets/stats.svg" width="100%" alt="GitHub stats, refreshed daily by GitHub Actions" />
 
 ### `:help abdel`
 
@@ -81,4 +78,4 @@ vim.keymap.set("n", "<leader>d", function() deploy(abdel) end, { desc = "ship it
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt=":q thanks for stopping by" />
+<img src="assets/footer.svg?v=3" width="100%" alt=":q thanks for stopping by" />
