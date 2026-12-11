@@ -21,6 +21,7 @@ local abdel = {
   iac      = { "Terraform", "Docker", "GitHub Actions + OIDC" },
   editor   = "neovim",
   os       = "Arch Linux", -- btw
+  favorite = "shrimp", -- 🦐
   learning = { "Kubernetes", "observability at scale" },
 }
 
