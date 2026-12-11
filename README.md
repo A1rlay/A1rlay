@@ -57,12 +57,14 @@ vim.keymap.set("n", "<leader>d", function() deploy(abdel) end, { desc = "ship it
 
 ### `:Telescope repos`
 
-| repo | what |
-|---|---|
-| [`nvim-config`](https://github.com/A1rlay/nvim-config) | my Neovim setup, where most of my evenings go |
-| [`terminalConfig`](https://github.com/A1rlay/terminalConfig) | WezTerm + shell dotfiles |
-| [`portfolio`](https://github.com/A1rlay/portfolio) | Next.js 16 + Tailwind v4 portfolio, Monokai theme |
-| [`qa-pulse`](https://github.com/A1rlay/qa-pulse) | Playwright results dashboard (Rails 8 + MySQL) |
+<p align="center">
+  <a href="https://github.com/A1rlay/qa-pulse"><img src="assets/card-qa-pulse.svg" width="49%" alt="qa-pulse" /></a>
+  <a href="https://github.com/A1rlay/nvim-config"><img src="assets/card-nvim-config.svg" width="49%" alt="nvim-config" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/A1rlay/portfolio"><img src="assets/card-portfolio.svg" width="49%" alt="portfolio" /></a>
+  <a href="https://github.com/A1rlay/terminalConfig"><img src="assets/card-terminalConfig.svg" width="49%" alt="terminalConfig" /></a>
+</p>
 
 ### `:checkhealth`
 

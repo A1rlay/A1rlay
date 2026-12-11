@@ -47,22 +47,22 @@
       <g class="fade d3">
         <rect x="318" y="236" width="10" height="10" rx="2" fill="#A6E22E" transform="rotate(45 323 241)"/>
         <text x="342" y="246" fill="#F8F8F2">Ship infrastructure</text>
-        <text x="682" y="246" fill="#FD971F" text-anchor="end">i</text>
+        <text x="682" y="246" text-anchor="end"><tspan fill="#75715E">SPC </tspan><tspan fill="#FD971F">i</tspan></text>
       </g>
       <g class="fade d4">
         <rect x="318" y="266" width="10" height="10" rx="2" fill="#66D9EF" transform="rotate(45 323 271)"/>
         <text x="342" y="276" fill="#F8F8F2">Cut CI minutes</text>
-        <text x="682" y="276" fill="#FD971F" text-anchor="end">c</text>
+        <text x="682" y="276" text-anchor="end"><tspan fill="#75715E">SPC </tspan><tspan fill="#FD971F">c</tspan></text>
       </g>
       <g class="fade d5">
         <rect x="318" y="296" width="10" height="10" rx="2" fill="#F92672" transform="rotate(45 323 301)"/>
         <text x="342" y="306" fill="#F8F8F2">Harden the supply chain</text>
-        <text x="682" y="306" fill="#FD971F" text-anchor="end">s</text>
+        <text x="682" y="306" text-anchor="end"><tspan fill="#75715E">SPC </tspan><tspan fill="#FD971F">s</tspan></text>
       </g>
       <g class="fade d6">
         <rect x="318" y="326" width="10" height="10" rx="2" fill="#AE81FF" transform="rotate(45 323 331)"/>
         <text x="342" y="336" fill="#F8F8F2">Tweak init.lua (again)</text>
-        <text x="682" y="336" fill="#FD971F" text-anchor="end">e</text>
+        <text x="682" y="336" text-anchor="end"><tspan fill="#75715E">SPC </tspan><tspan fill="#FD971F">e</tspan></text>
       </g>
     </g>
 
