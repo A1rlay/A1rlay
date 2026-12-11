@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label=":q thanks for stopping by">
+  <defs>
+    <style>
+      text { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="55" rx="10" fill="#1E1F1C" stroke="#3E3D32"/>
+  <text x="24" y="34" font-size="16" fill="#F8F8F2">:q</text>
+  <rect x="48" y="19" width="9" height="19" fill="#A6E22E" class="cursor"/>
+  <text x="976" y="34" font-size="13" fill="#75715E" text-anchor="end">"thanks for stopping by" written, 0 errors</text>
+</svg>
