@@ -27,12 +27,6 @@ local abdel = {
 vim.keymap.set("n", "<leader>d", function() deploy(abdel) end, { desc = "ship it" })
 ```
 
-### `:Architecture testing-lab`
-
-Each PR's tests run on **ECS Fargate** instead of GitHub runners. I designed and built it end to end, all in **Terraform**.
-
-<img src="assets/testing-lab.svg" width="100%" alt="Testing Lab architecture diagram" />
-
 ### `:Changelog`
 
 - **CI/CD.** Faster GitHub Actions through caching and sharding, plus dependency-graph test selection so PRs only run the tests a change can reach.
