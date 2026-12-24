@@ -78,4 +78,4 @@ vim.keymap.set("n", "<leader>d", function() deploy(abdel) end, { desc = "ship it
 
 <br/>
 
-<img src="assets/footer.svg?v=3" width="100%" alt=":q thanks for stopping by" />
+<img src="assets/footer.svg?v=4" width="100%" alt=":q thanks for stopping by" />
