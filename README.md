@@ -1,7 +1,8 @@
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/header.png">
-  <img src="assets/header.webp" width="100%" alt="Abdel Perez, DevOps / Platform Engineer. I build cloud platforms that report their own failures. Behind the text, a shrimp made of orange light swims through dark water.">
+  <source type="image/avif" srcset="assets/header.avif">
+  <img src="assets/header.png" width="100%" alt="Abdel Perez, DevOps / Platform Engineer. I build cloud platforms that report their own failures. Behind the text, a shrimp made of orange light swims through dark water.">
 </picture>
 </p>
 

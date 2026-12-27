@@ -8,7 +8,6 @@ if (!token) throw new Error("GITHUB_TOKEN is required");
 
 const query = `query($login: String!) {
   user(login: $login) {
-    pullRequests { totalCount }
     contributionsCollection {
       contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } }
     }
@@ -48,7 +47,7 @@ const tiles = [
   ["contributions", cal.totalContributions, "#ff8a5c", "last 12 months"],
   ["best day", bestDay, "#ffd866", "contributions"],
   ["public repos", u.repositories.totalCount, "#fcfcfa", "owned, no forks"],
-  ["pull requests", u.pullRequests.totalCount, "#fcfcfa", "all time"],
+  ["active days", days.filter((d) => d.contributionCount > 0).length, "#fcfcfa", "last 12 months"],
 ];
 const tileSvg = tiles.map(([label, val, col, sub], i) => {
   const x = 28 + i * 118;

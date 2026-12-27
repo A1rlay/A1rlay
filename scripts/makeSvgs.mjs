@@ -12,7 +12,7 @@ const steps = [["Push", "GitHub Actions"], ["Sign-in", "OIDC, no stored keys"], 
 const X = (i) => 92 + i * 163.2, Y = 132;
 const at = (pct, i, o = 1, extra = "") => `${pct}% { transform: translateX(${X(i).toFixed(1)}px); opacity: ${o}; ${extra} }`;
 const T = "14s";
-out("flow.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="318" viewBox="0 0 1000 318" role="img" aria-label="How a pull request is tested on AWS: push, sign-in, queue, dispatch, tests, verdict. A watchdog reports runs that die.">
+out("flow.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="How a pull request is tested on AWS: push, sign-in, queue, dispatch, tests, verdict. A watchdog reports runs that die.">
 <!-- Shrimp: Noto Emoji by Google, Apache License 2.0 -->
 <style>text { font-family: ${F}; text-anchor: middle }
 .a { animation: a ${T} linear infinite; opacity: 0 } .b { animation: b ${T} linear infinite; opacity: 0 }
@@ -30,7 +30,7 @@ out("flow.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="31
 ${still}</style>
 <defs><radialGradient id="y"><stop offset="0" stop-color="${C.yellow}"/><stop offset=".3" stop-color="${C.yellow}" stop-opacity=".55"/><stop offset="1" stop-color="${C.yellow}" stop-opacity="0"/></radialGradient>
 <radialGradient id="o"><stop offset="0" stop-color="${C.orange}"/><stop offset=".3" stop-color="${C.orange}" stop-opacity=".55"/><stop offset="1" stop-color="${C.orange}" stop-opacity="0"/></radialGradient></defs>
-<rect x=".5" y=".5" width="999" height="317" rx="16" fill="${C.bg}" stroke="${C.line}"/>
+<rect x="1" y="1" width="998" height="317" rx="16" fill="${C.bg}" stroke="${C.line}"/>
 <text x="32" y="44" font-size="20" font-weight="600" fill="${C.fg}" style="text-anchor:start">One pull request on the platform</text>
 <line x1="${X(0)}" y1="${Y}" x2="${X(5)}" y2="${Y}" stroke="${C.line}" stroke-width="2"/>
 ${steps.map(([n, d], i) => `<circle cx="${X(i)}" cy="${Y}" r="17" fill="${C.tile}" stroke="${C.line}" stroke-width="2"/><circle cx="${X(i)}" cy="${Y}" r="4" fill="${C.dim}"/>
