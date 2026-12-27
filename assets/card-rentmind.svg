@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="218" viewBox="0 0 480 218" role="img" aria-label="RentMind: Recurring payments for small owners: who owes what, a private page for each customer, and PDF receipts.">
+<style>text { font-family: Inter,-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif }</style>
+<rect x=".5" y=".5" width="479" height="205" rx="16" fill="#0a1d27" stroke="#24485a"/>
+<text x="28" y="48" font-size="24" font-weight="700" fill="#fcfcfa">RentMind</text>
+<text x="452" y="47" font-size="14" font-weight="600" fill="#ff8a5c" text-anchor="end">Live app</text>
+<text x="28" y="84" font-size="16" fill="#d5dcdd">Recurring payments for small owners:</text>
+<text x="28" y="107" font-size="16" fill="#d5dcdd">who owes what, a private page for each</text>
+<text x="28" y="130" font-size="16" fill="#d5dcdd">customer, and PDF receipts.</text>
+<line x1="28" y1="156" x2="452" y2="156" stroke="#24485a"/><text x="28" y="182" font-size="14" fill="#9fb1b7">Next.js · TypeScript · PostgreSQL · Drizzle</text>
+</svg>

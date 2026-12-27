@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="218" viewBox="0 0 480 218" role="img" aria-label="LearnWithMe: Learning platform where an expert teaches each subject, with videos, quizzes and a chart of how each skill grows.">
+<style>text { font-family: Inter,-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif }</style>
+<rect x=".5" y=".5" width="479" height="205" rx="16" fill="#0a1d27" stroke="#24485a"/>
+<text x="28" y="48" font-size="24" font-weight="700" fill="#fcfcfa">LearnWithMe</text>
+<text x="452" y="47" font-size="14" font-weight="600" fill="#ff8a5c" text-anchor="end">Live app</text>
+<text x="28" y="84" font-size="16" fill="#d5dcdd">Learning platform where an expert teaches</text>
+<text x="28" y="107" font-size="16" fill="#d5dcdd">each subject, with videos, quizzes and</text>
+<text x="28" y="130" font-size="16" fill="#d5dcdd">a chart of how each skill grows.</text>
+<line x1="28" y1="156" x2="452" y2="156" stroke="#24485a"/><text x="28" y="182" font-size="14" fill="#9fb1b7">Next.js · TypeScript · tRPC · Prisma</text>
+</svg>
